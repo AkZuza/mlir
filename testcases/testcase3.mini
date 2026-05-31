@@ -1,0 +1,7 @@
+// Test 3: Nested expressions and operator precedence
+let x = 2 + 3 * 4;
+let y = (2 + 3) * 4;
+let z = x + y - 1;
+print(x);
+print(y);
+print(z);

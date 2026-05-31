@@ -1,0 +1,3 @@
+// Invalid case: missing right-hand side of assignment
+let x =
+print(x);

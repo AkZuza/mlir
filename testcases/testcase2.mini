@@ -1,0 +1,9 @@
+// Test 2: Multiple variables and arithmetic
+let a = 3;
+let b = 4;
+let c = a * b;
+let d = c - 2;
+print(a);
+print(b);
+print(c);
+print(d);

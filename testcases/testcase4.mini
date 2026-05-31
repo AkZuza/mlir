@@ -1,0 +1,8 @@
+// Test 4: If statement with comparison
+let score = 85;
+let pass = 60;
+if (score >= pass) {
+    print(1);
+} else {
+    print(0);
+}

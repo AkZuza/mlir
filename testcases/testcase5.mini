@@ -1,0 +1,8 @@
+// Test 5: Complex arithmetic — compound interest approximation
+// Demonstrates constant folding effectiveness
+let principal = 1000;
+let rate_pct = 5;
+let years = 3;
+let interest = principal * rate_pct / 100 * years;
+let total = principal + interest;
+print(total);
